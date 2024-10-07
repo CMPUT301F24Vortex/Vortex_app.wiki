@@ -33,6 +33,8 @@ US 01.06.02 As an entrant I want to be able to be sign up for an event by scanni
 US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password
 
 
+***
+
 
 **Organizer:**
 
@@ -72,6 +74,8 @@ US 02.07.02 As an organizer I want to send notifications to all selected entrant
 
 US 02.07.03 As an organizer I want to send a notification to all canceled entrants
 
+
+***
 
 
 **Admin:**
