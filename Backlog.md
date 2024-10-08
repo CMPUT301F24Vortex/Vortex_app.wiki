@@ -23,4 +23,36 @@ US 01.03.02 Allow entrants to remove profile pic
 * Story points:
 * Risk:
 
+US 01.03.03 Deterministically generated profile pics
+* Story points:
+* Risk:
+
+US 01.04.01 Send notifs to entrants upon 'winning'
+* Story points:
+* Risk:
+
+US 01.04.02 Send notifs to entrants upon 'losing'
+* Story points:
+* Risk: 
+
+US 01.04.03 Allow user to opt-out of notifs
+* Story points:
+* Risk: 
+
+US 01.05.01 Allow entrants another chance if a selected entrant declines
+* Story points:
+* Risk:
+
+US 01.05.02 Allow entrants to accept invitation if chosen
+* Story points:
+* Risk:
+
+US 01.05.03 Allow entrants to decline invitation if chosen
+* Story points:
+* Risk:
+
+
+
+
+
 
