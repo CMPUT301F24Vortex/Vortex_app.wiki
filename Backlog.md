@@ -142,6 +142,46 @@ US 02.07.03 Allow organizer to send a notification to all canceled entrants
 * Risk:
 
 
+***
+
+
+**Admin**
+
+US 03.01.01 Allow administrator to be able to remove events.
+* Story points:
+* Risk:
+
+US 03.02.01 Allow administrator to be able to remove profiles.
+* Story points:
+* Risk:
+
+US 03.03.01 Allow administrator to be able to remove images.
+* Story points:
+* Risk:
+
+US 03.03.02 Allow administrator to be able to remove hashed QR code data
+* Story points:
+* Risk:
+
+US 03.04.01 Allow administrator to be able to browse events.
+* Story points:
+* Risk:
+
+US 03.05.01 Allow administrator to be able to browse profiles.
+* Story points:
+* Risk:
+
+US 03.06.01 Allow administrator to be able to browse images.
+* Story points:
+* Risk:
+
+US 03.07.01 Allow administrator to remove facilities that violate app policy
+* Story points:
+* Risk:
+
+
+***
+
 
 
 
