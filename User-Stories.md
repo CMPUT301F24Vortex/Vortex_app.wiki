@@ -94,4 +94,4 @@ US 03.05.01 As an administrator, I want to be able to browse profiles.
 
 US 03.06.01 As an administrator, I want to be able to browse images.
 
-US 03.07.01 As an administrator I want to remove facilities that violate app policy************
+US 03.07.01 As an administrator I want to remove facilities that violate app policy
