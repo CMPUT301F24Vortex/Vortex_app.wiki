@@ -51,6 +51,23 @@ US 01.05.03 Allow entrants to decline invitation if chosen
 * Story points:
 * Risk:
 
+US 01.06.01 Allow user to scan QR to view event details
+* Story points:
+* Risk:
+
+US 01.06.02 Allow users to sign up by scanning QR
+* Story points:
+* Risk:
+
+US 01.07.01 Allow entrant to be identified by device
+* Story points:
+* Risk:
+
+
+***
+
+
+
 
 
 
