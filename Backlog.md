@@ -1,4 +1,5 @@
 **User**
+
 US 01.01.01 Allow entrants to join the waiting list for a specific event.
 * Story points: 2
 * Risk: low
