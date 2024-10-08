@@ -1,4 +1,4 @@
-**User**
+**Entrant**
 
 US 01.01.01 Allow entrants to join the waiting list for a specific event.
 * Story points: 2
@@ -67,7 +67,79 @@ US 01.07.01 Allow entrant to be identified by device
 
 ***
 
+**Organizer**
 
+US 02.01.01 Allow organizer to create event, generate a unique QR code that links to the event description and event poster
+* Story points:
+* Risk:
+
+US 02.01.02 Allow organizer to store hash data of the generated QR code in their database
+* Story points:
+* Risk:
+
+US 02.01.03 Allow organizer to create and manage facility profile
+* Story points:
+* Risk:
+
+US 02.02.01 Allow organizer to view list of entrants who joined an event waiting list
+* Story points:
+* Risk:
+
+US 02.02.02 Allow organizer to see on a map where entrants joined an event waiting list from.
+* Story points:
+* Risk:
+
+US 02.03.01 Allow organizer to OPTIONALLY limit the number of entrants who can join a waiting list
+* Story points:
+* Risk:
+
+US 02.04.01 Allow organizer to upload an event poster
+* Story points:
+* Risk:
+
+US 02.04.02 Allow organizer to update an event poster
+* Story points:
+* Risk:
+
+US 02.05.01 Allow organizer to send a notification to chosen entrants to sign up for events
+* Story points:
+* Risk:
+
+US 02.05.02 Allow organizer to sample a specified number of attendees to register for the event
+* Story points:
+* Risk:
+
+US 02.05.03 Allow organizer to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
+* Story points:
+* Risk:
+
+US 02.06.01 Allow organizer to view a list of all chosen entrants who are invited to apply
+* Story points:
+* Risk:
+
+US 02.06.02 Allow organizer to see a list of all the canceled entrants
+* Story points:
+* Risk:
+
+US 02.06.03 Allow organizer to see a final list of entrants who enrolled for the event
+* Story points:
+* Risk:
+
+US 02.06.04 Allow organizer to cancel entrants that did not sign up for the event
+* Story points:
+* Risk:
+
+US 02.07.01 Allow organizer to send notifications to all entrants on the waiting list
+* Story points:
+* Risk:
+
+US 02.07.02 Allow organizer to send notifications to all selected entrants
+* Story points:
+* Risk:
+
+US 02.07.03 Allow organizer to send a notification to all canceled entrants
+* Story points:
+* Risk:
 
 
 
