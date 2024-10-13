@@ -3,14 +3,17 @@
 US 01.01.01 Allow entrants to join the waiting list for a specific event.
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 01.01.02 Allow entrants to unjoin a waiting list for a specific event.
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 01.02.01 Allow entrants to provide personal info
 * Story points: 3
 * Risk: medium
+* Should be done in the halfway checkpoint.
 
 US 01.02.02 Allow entrants to update personal info
 * Story points: 3
@@ -19,6 +22,7 @@ US 01.02.02 Allow entrants to update personal info
 US 01.03.01 Allow entrants to upload profile pic.
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 01.03.02 Allow entrants to remove profile pic
 * Story points: 2
@@ -31,6 +35,7 @@ US 01.03.03 Deterministically generated profile pics
 US 01.04.01 Send notifs to entrants upon 'winning'
 * Story points: 3
 * Risk: medium
+* Should be done in the halfway checkpoint.
 
 US 01.04.02 Send notifs to entrants upon 'losing'
 * Story points: 2
@@ -39,6 +44,7 @@ US 01.04.02 Send notifs to entrants upon 'losing'
 US 01.04.03 Allow user to opt-out of notifs
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 01.05.01 Allow entrants another chance if a selected entrant declines
 * Story points: 3
@@ -47,6 +53,7 @@ US 01.05.01 Allow entrants another chance if a selected entrant declines
 US 01.05.02 Allow entrants to accept invitation if chosen
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 01.05.03 Allow entrants to decline invitation if chosen
 * Story points: 2
@@ -72,6 +79,7 @@ US 01.07.01 Allow entrant to be identified by device
 US 02.01.01 Allow organizer to create event, generate a unique QR code that links to the event description and event poster
 * Story points: 4
 * Risk: medium
+* Should be done in the halfway checkpoint.
 
 US 02.01.02 Allow organizer to store hash data of the generated QR code in their database
 * Story points: 3
@@ -84,6 +92,7 @@ US 02.01.03 Allow organizer to create and manage facility profile
 US 02.02.01 Allow organizer to view list of entrants who joined an event waiting list
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 02.02.02 Allow organizer to see on a map where entrants joined an event waiting list from.
 * Story points: 4
@@ -96,6 +105,7 @@ US 02.03.01 Allow organizer to OPTIONALLY limit the number of entrants who can j
 US 02.04.01 Allow organizer to upload an event poster
 * Story points: 3
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 02.04.02 Allow organizer to update an event poster
 * Story points: 2
@@ -104,6 +114,7 @@ US 02.04.02 Allow organizer to update an event poster
 US 02.05.01 Allow organizer to send a notification to chosen entrants to sign up for events
 * Story points: 3
 * Risk: medium
+* Should be done in the halfway checkpoint.
 
 US 02.05.02 Allow organizer to sample a specified number of attendees to register for the event
 * Story points: 3
@@ -150,6 +161,7 @@ US 02.07.03 Allow organizer to send a notification to all canceled entrants
 US 03.01.01 Allow administrator to be able to remove events.
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 03.02.01 Allow administrator to be able to remove profiles.
 * Story points: 2
@@ -166,6 +178,7 @@ US 03.03.02 Allow administrator to be able to remove hashed QR code data
 US 03.04.01 Allow administrator to be able to browse events.
 * Story points: 2
 * Risk: low
+* Should be done in the halfway checkpoint.
 
 US 03.05.01 Allow administrator to be able to browse profiles.
 * Story points: 2
