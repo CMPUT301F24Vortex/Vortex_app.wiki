@@ -1,5 +1,5 @@
 ### Mockup
-https://https://www.figma.com/design/LuCzfP8ViMyQT67JRK2vrB/CMPUT-301-Project-2?node-id=32-140
+www.figma.com/design/LuCzfP8ViMyQT67JRK2vrB/CMPUT-301-Project-2?node-id=32-140
 
 ![CMPUT_301_mockup](https://github.com/user-attachments/assets/8cee62f9-424c-45ef-82d6-a7eee4171a3a)
 
