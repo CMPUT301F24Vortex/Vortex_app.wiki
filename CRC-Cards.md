@@ -11,3 +11,16 @@
 - EventManager
 - NotificationManager
 - Device
+
+---
+
+## Class: Admin
+**Responsibilities**:
+- Manage and delete events, profiles, images and QR codes.
+- Oversee facility compliance and handle non-compliant removals.
+- Browse and manage content across the platform.
+
+**Collaborators**:
+- EventManager
+- FacilityManager
+- Database
