@@ -15,7 +15,7 @@
 |---------------------------------------------------------------|-----------------|
 | Manage and delete events, profiles, images and QR codes       | EventManager    |
 | Oversee facility compliance and handle non-compliant removals.| FacilityManager |
-| Browsed and manage content across the platform.               | Database        |
+| Browse and manage content across the platform.                | Database        |
 
 ## EventManager
 | Responsibilities                                                           | Collaborators      |
