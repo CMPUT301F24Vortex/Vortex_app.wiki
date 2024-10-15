@@ -15,3 +15,32 @@
 | Manage and delete events, profiles, images and QR codes       | EventManager    |
 | Oversee facility compliance and handle non-compliant removals.| FacilityManager |
 | Browsed and manage content across the platform.               | Database        |
+
+## EventManager
+| Responsibilities                                                           | Collaborators      |
+|----------------------------------------------------------------------------|--------------------|
+| Manage joining and leaving the waiting list.                               | EventManager       |
+| Handle re-selection opportunities.                                         | PoolingSystem      |
+
+
+## NotificationManager
+
+| Responsibilities                                                                  | Collaborators   |
+|-----------------------------------------------------------------------------------|-----------------|
+| Send notifications to entrants and organizers based on preferences.               | EventManager    |
+| Support bulk notifications for waiting list updates, selections and cancellations.| FacilityManager |
+
+## facilityManager
+
+| Responsibilities                                                                  | Collaborators   |
+|-----------------------------------------------------------------------------------|-----------------|
+| Manage facilities and ensure policy compliance.                                   | Admin           |
+| Allow administrators to remove non-compliance facilities.                         | Database        |
+
+## Database
+
+| Responsibilities                                                                  | Collaborators   |
+|-----------------------------------------------------------------------------------|-----------------|
+| Store and retrieve data for events, entrants, notifications and facilities.       | EventManager    |
+| Maintain data integrity and support secure storage of sensitive information.      | FacilityManager |
+|                                                                                   | Admin           |
