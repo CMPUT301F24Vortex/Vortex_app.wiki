@@ -21,8 +21,9 @@
 - Browse and manage content across the platform.
 
 **Collaborators**:
-- EventManager
-<img width="325" alt="Image_20241011195856" src="https://github.com/user-attachments/assets/bf3a8d91-229d-487d-9f99-5ab35cee2904">
-
 - FacilityManager
 - Database
+
+---
+- EventManager
+<img width="325" alt="Image_20241011195856" src="https://github.com/user-attachments/assets/bf3a8d91-229d-487d-9f99-5ab35cee2904">
