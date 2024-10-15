@@ -5,8 +5,9 @@
 |----------------------------------------------------------------------------|--------------------|
 | Manage personal profile information (name, email, phone, profile picture). | EventManager       |
 | Join or leave event waiting lists.                                         | NotificationManager|
-| Handle notification preferences about events.                              | Device             |
-| Authenticate via device (avoid username/password).                         | Admin              |
+| Handle notification preferences.                                           | Device             |
+| Receive and manage notifications about events.                             |                    |
+| Authenticate via device (avoid username/password).                         |                    |
 
 ## Admin
 
@@ -27,15 +28,15 @@
 
 | Responsibilities                                                                  | Collaborators   |
 |-----------------------------------------------------------------------------------|-----------------|
-| Send notifications to entrants and organizers based on preferences.               | EventManager    |
-| Support bulk notifications for waiting list updates, selections and cancellations.| FacilityManager |
+| Send notifications to entrants and organizers based on their preferences.         | Entrant         |
+| Support bulk notifications for waiting list updates, selections and cancellations.| EventManager    |
 
-## facilityManager
+## FacilityManager
 
 | Responsibilities                                                                  | Collaborators   |
 |-----------------------------------------------------------------------------------|-----------------|
 | Manage facilities and ensure policy compliance.                                   | Admin           |
-| Allow administrators to remove non-compliance facilities.                         | Database        |
+| Allow administrators to remove non-compliant facilities.                          | Database        |
 
 ## Database
 
