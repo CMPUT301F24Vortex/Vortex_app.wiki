@@ -3,3 +3,4 @@
 > 1. we eidted the figma
 > 2. we organized the folder
 > 3. we organized the backlog
+> 4. we deleted some unnecessary branches
