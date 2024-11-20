@@ -2,4 +2,4 @@
 * 2024-11-21 Wed:
 > 1. we eidted the figma
 > 2. we organized the folder
-> 3. we organized the gitlog
+> 3. we organized the backlog
