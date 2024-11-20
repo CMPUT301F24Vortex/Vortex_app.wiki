@@ -2,5 +2,6 @@
 * 2024-11-21 Wed:
 > 1. we eidted the figma
 > 2. we organized the folder
-> 3. we organized the backlog
+> 3. we organized the backlog that we haven't done
 > 4. we deleted some unnecessary branches
+> 5. we connected the firebase into waiting list
