@@ -2,35 +2,6 @@
 Action Plan:
 Organize the project files into a clear folder structure for better organization and readability.
 
-Example Folder Structure:
-plaintext
-Copy code
-project-root/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── com/
-│   │   │       └── example/
-│   │   │           └── project/
-│   │   │               ├── controllers/    # All controllers (e.g., MainController.java)
-│   │   │               ├── models/         # All data models (e.g., User.java, Event.java)
-│   │   │               ├── views/          # UI-related code or XML layouts
-│   │   │               ├── services/       # Logic-heavy services (e.g., FirebaseService.java)
-│   │   │               └── utils/          # Utility classes (e.g., DateUtils.java)
-│   ├── test/
-│   │   ├── java/
-│   │   │   └── com/
-│   │   │       └── example/
-│   │   │           └── project/
-│   │   │               ├── controllers/    # Test files for controllers
-│   │   │               ├── models/         # Test files for models
-│   │   │               └── services/       # Test files for services
-├── docs/
-│   ├── meeting_logs/                       # Meeting logs
-│   ├── javadoc/                            # Generated Javadoc
-│   └── backlog.md                          # GitHub backlog document
-├── resources/                              # Any non-code resources (e.g., images, JSON files)
-└── build.gradle                            # Gradle file (or pom.xml for Maven)
 Deliverable:
 Move existing files into their respective folders based on this structure.
 Push the organized project to the GitHub repository.
