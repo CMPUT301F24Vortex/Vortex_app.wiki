@@ -1,54 +1,33 @@
-1. Folder Structure
-Action Plan:
+# 1. Folder Structure
+## Action Plan:
 Organize the project files into a clear folder structure for better organization and readability.
 
-Deliverable:
+## Deliverable:
 Move existing files into their respective folders based on this structure.
 Push the organized project to the GitHub repository.
 
-2. Update the GitHub Backlog
-Action Plan:
+# 2. Update the GitHub Backlog
+## Action Plan:
 Ensure that the project backlog is complete, organized, and updated on GitHub.
 
-Steps:
+## Steps:
 Audit Existing Backlog:
 
 Review the backlog for missing tasks.
 Identify tasks required to address the feedback (e.g., folder restructuring, Javadoc generation).
-Add Missing Tasks:
 
-Example tasks:
-"Organize folder structure."
-"Generate Javadoc for codebase."
-"Record and upload meeting logs."
-"Fix Firebase integration."
-"Complete testing for controllers and models."
-Use Labels:
-
-Add labels for clarity, e.g., enhancement, bug, documentation, testing.
-Assign Tasks:
-
+and we update it regularly.
 Assign tasks to team members.
 Set due dates if necessary.
 Example Backlog Task Format: On GitHub, add issues like this:
 
-markdown
-Copy code
-**Task**: Organize folder structure
-**Description**: Move files into a structured format as per project guidelines.
-**Assigned to**: [Team Member Name]
-**Priority**: High
-**Status**: Open
-Deliverable:
-A fully updated GitHub backlog with all tasks, labels, and assignments.
 
-
-3. Record Meeting Logs
-Issue: we didn't record any meeting log so far.
-Action Plan:
+# 3. Record Meeting Logs
+## Issue: we didn't record any meeting log so far.
+## Action Plan:
 Document past and future meeting discussions for better tracking and accountability.
 
-Steps:
+## Steps:
 Create a Standard Template: Use the following format:
 
 example
