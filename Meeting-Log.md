@@ -24,3 +24,4 @@
 Attendee: Chris, Gyurim
 1. Chris fixed the bug in ProfileActivity and Gyurim merged his work
 2. Gyurim finished geolocation and mapping.
+3. Gyurim starts working on selected list in organizer.
