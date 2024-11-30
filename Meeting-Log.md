@@ -10,7 +10,7 @@
 2. Gyurim made a MVC folder structure
 
 * 2024-11-29 Thur:
-1. Gyurim finished final list and cancelled list in organizer menu.
+1. Gyurim finished final list and cancelled list in organizer menu, and warning sign when they join in waitinglist that requires geolocation.
 
 * 2024-11-29 Fri:
 1. Alex and Helena were talking about the firebase structure in the morning.
