@@ -30,4 +30,9 @@ Attendee: Chris, Gyurim
 3. Gyurim starts working on selected list in organizer.
 
 Attendee: Gyurim, Helena
-1. Gyuirm and Helena merged our own work into main properly.
+
+Through: in-person
+1. Gyuirm and Helena merged all the updated work into main properly.
+2. Helena completed myEvents Screen, EntrantActivity Screen, unjoining waiting list, confirmed selected events and waitinglist page for organizer. 
+3. Gyuirm and Helena found some bugs and fixed it.
+4. We also updated the git backlog.
