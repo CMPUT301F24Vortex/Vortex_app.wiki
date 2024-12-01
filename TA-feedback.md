@@ -1,4 +1,6 @@
 # 1. Folder Structure
+## Issue:
+We had so many files without any single folder which made us so confused.
 ## Action Plan:
 Organize the project files into a clear folder structure for better organization and readability.
 
@@ -23,7 +25,8 @@ Example Backlog Task Format: On GitHub, add issues like this:
 
 
 # 3. Record Meeting Logs
-## Issue: we didn't record any meeting log so far.
+## Issue: 
+we didn't record any meeting log so far.
 ## Action Plan:
 Document past and future meeting discussions for better tracking and accountability.
 
