@@ -93,3 +93,18 @@
 |------------------------------------------------------------------------------------------------------------------|-------------|
 | Manages user location details, including name, address, latitude, longitude, and timestamp.|  user      |
 | Provides formatted name and coordinates.              |    |
+
+## orgList
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Manages the relationship between organizers and events using user ID and event ID. | User    |
+|                                                                                   | Event        |
+
+## MyFirebaseMessagingService
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Handles incoming Firebase Cloud Messaging (FCM) notifications and token management.  |FirebaseAuth |
+| Processes notification data, saves tokens to Firestore, and displays notifications on the device.  |FirebaseFirestore |
+|                                                                                 |FirebaseMessaging|
