@@ -15,11 +15,11 @@ Nobody except Alex takes move their task from "not started" in backlog.
 Ensure that the project backlog is complete, organized, and updated on GitHub.
 
 ## Steps:
-Review the backlog for missing tasks.
-Identify tasks required to address the feedback.
-and we update it regularly.
-Assign tasks to team members.
-Set due dates if necessary.
+* Review the backlog for missing tasks.
+* Identify tasks required to address the feedback.
+* and we update it regularly.
+* Assign tasks to team members.
+* Set due dates if necessary.
 
 # 3. Record Meeting Logs
 ## Issue: 
