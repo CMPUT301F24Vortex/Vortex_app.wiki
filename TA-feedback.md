@@ -28,15 +28,15 @@ we didn't record any meeting log so far.
 Document past and future meeting discussions for better tracking and accountability.
 
 ## Steps:
-Create a Standard Template: Use the following format:
+* Create a Standard Template: Use the following format:
 
-example
-Date: [YYYY-MM-DD]
-Attendees: [List of Names]
-Agenda: [List agenda items]
-Discussion Points: [Key points discussed]
-Action Items: [Tasks with assigned members and deadlines]
+* example
+* > Date: [YYYY-MM-DD]
+> * Attendees: [List of Names]
+> * Agenda: [List agenda items]
+> * Discussion Points: [Key points discussed]
+> * Action Items: [Tasks with assigned members and deadlines]
 
 
-Review notes or team communication to create logs for previous meetings.
-Save Logs: We saved in wiki in github.
+* Review notes or team communication to create logs for previous meetings.
+* Save Logs: We saved in wiki in github.
