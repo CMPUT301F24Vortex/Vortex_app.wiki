@@ -9,20 +9,17 @@ Move existing files into their respective folders based on this structure.
 Push the organized project to the GitHub repository.
 
 # 2. Update the GitHub Backlog
+## Issue:
+Nobody except Alex takes move their task from "not started" in backlog.
 ## Action Plan:
 Ensure that the project backlog is complete, organized, and updated on GitHub.
 
 ## Steps:
-Audit Existing Backlog:
-
 Review the backlog for missing tasks.
-Identify tasks required to address the feedback (e.g., folder restructuring, Javadoc generation).
-
+Identify tasks required to address the feedback.
 and we update it regularly.
 Assign tasks to team members.
 Set due dates if necessary.
-Example Backlog Task Format: On GitHub, add issues like this:
-
 
 # 3. Record Meeting Logs
 ## Issue: 
