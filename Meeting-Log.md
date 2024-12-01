@@ -21,7 +21,11 @@
 6. Alex is working on Admin.
 
 * 2024-11-30 Sat:
+
 Attendee: Chris, Gyurim
 1. Chris fixed the bug in ProfileActivity and Gyurim merged his work
 2. Gyurim finished geolocation and mapping.
 3. Gyurim starts working on selected list in organizer.
+
+Attendee: Gyurim, Helena
+1. Gyuirm and Helena merged our own work into main properly.
