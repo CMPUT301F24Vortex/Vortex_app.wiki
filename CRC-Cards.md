@@ -72,4 +72,10 @@
 
 | Responsibilities                                                                                                 |Collaborators|
 |------------------------------------------------------------------------------------------------------------------|-------------|
-| Manages notification details such as title, message, status, unique ID, and timestamp for display and management.|   Center    |
+| Manages notification details such as title, message, status, unique ID, and timestamp for display and management.|   --        |
+
+## OrgNotification
+
+| Responsibilities                                                                              |Collaborators|
+|-----------------------------------------------------------------------------------------------|-------------|
+| Manages organizer-specific notifications, including title, message, notification ID, and date.|  NotificationModel|
