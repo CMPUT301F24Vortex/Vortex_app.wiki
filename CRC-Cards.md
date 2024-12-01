@@ -45,3 +45,31 @@
 | Store and retrieve data for events, entrants, notifications and facilities.       | EventManager    |
 | Maintain data integrity and support secure storage of sensitive information.      | FacilityManager |
 |                                                                                   | Admin           |
+
+## Center
+
+| Responsibilities                                                                  | Collaborators   |
+|-----------------------------------------------------------------------------------|-----------------|
+| Manages information about the center, including name, address,                    | Event           |
+| facility ID, and organizer ID.                                                    | Facility        |
+
+## Event
+
+| Responsibilities                                                                                    | Collaborators|
+|-----------------------------------------------------------------------------------------------------|--------------|
+| Manages event details such as name, date, time, location, price, and maximum number of participants.| Center       |
+| Supports geolocation requirements and associations with facilities/organizers.                      | Facility     |
+|                                                                                                     | Orglist      |
+
+## Facility
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Stores and manages facility information, including name, address, and unique ID.  | Center       |
+|                                                                                   | Event        |
+
+## NotificationModel
+
+| Responsibilities                                                                                                 |Collaborators|
+|------------------------------------------------------------------------------------------------------------------|-------------|
+| Manages notification details such as title, message, status, unique ID, and timestamp for display and management.|   Center    |
