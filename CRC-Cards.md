@@ -79,3 +79,17 @@
 | Responsibilities                                                                              |Collaborators|
 |-----------------------------------------------------------------------------------------------|-------------|
 | Manages organizer-specific notifications, including title, message, notification ID, and date.|  NotificationModel|
+
+## User
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Manages user profile details, including name, email, contact information, avatar URL, device info, and unique ID.  | orgList|
+|  Provides access to full name and other attributes.                  | Event|
+
+## UserLocation
+
+| Responsibilities                                                                                                 |Collaborators|
+|------------------------------------------------------------------------------------------------------------------|-------------|
+| Manages user location details, including name, address, latitude, longitude, and timestamp.|  user      |
+| Provides formatted name and coordinates.              |    |
