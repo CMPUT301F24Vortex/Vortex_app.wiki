@@ -106,3 +106,166 @@
 | Handles incoming Firebase Cloud Messaging (FCM) notifications and token management.  |FirebaseAuth |
 | Processes notification data, saves tokens to Firestore, and displays notifications on the device.  |FirebaseFirestore |
 |                                                                                 |FirebaseMessaging|
+
+## UserTokenManager
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Manages Firebase Cloud Messaging (FCM) tokens and user IDs.                     | FirebaseAuth|
+| Handles local storage and retrieval of these values using SharedPreferences.            | FirebaseMessaging|
+
+## AdminConfirmEventDeleteFragment
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a confirmation dialog for deleting an event.           | AdminEventScreen|
+| Calls the deleteEvent method of its listener when confirmed.           |          |
+
+## AdminConfirmFacilityDeleteFragment
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a confirmation dialog for deleting a facility.           | Admin-related components|
+| Calls the deleteFacility method of its listener when confirmed.           |          |
+
+## AdminConfirmUserDeleteFragment
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a confirmation dialog for deleting a user.          | Admin-related components|
+| Calls the deleteUser method of its listener when confirmed.           |          |
+
+## AdminEventArrayAdapter
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Custom adapter for displaying a list of events in an admin interface.          | Event|
+| Loads and formats event data and images.         |  Glide   |
+
+## AdminEventInfoScreen
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays detailed information about a specific event, retrieved dynamically from Firestore.          | Event|
+| Includes navigation buttons.         |  FirebaseFirestore|
+
+## AdminEventScreen
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of events in a facility, retrieved dynamically from Firestore.         | Event|
+| Supports viewing, editing, and deleting events.                  |  FirebaseFirestore|
+|                                                                 |  AdminEventArrayAdapter|
+
+## AdminFacilityArrayAdapter
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Custom adapter for displaying a list of facilities in an admin interface.         | Center|
+| Loads and formats facility data.                  |  Android UI|
+
+## AdminFacilityScreen
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of facilities retrieved from Firestore.          | Center|
+| Allows viewing facility details and deleting facilities.                  |  AdminFacilityArrayAdapter|
+|                                                                    |  FirebaseFirestore|
+
+## AdminMainscreen
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Main navigation screen for the admin role, linking to various admin functionalities (profile, facilities, etc.). | AdminProfileScreen|
+|                                                                           |  AdminFacilityScreen|
+|                                                                    |  MainActivity|
+
+## AdminProfileScreen
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of user profiles retrieved from Firestore. | User|
+| Allows viewing user details.                        |  AdminUserArrayAdapter|
+|                                                                    |  FirebaseFirestore|
+
+## AdminProfileViewer
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays detailed information about a specific user profile. | User|
+| Supports deleting the user from Firestore.                       |  AdminConfirmUserDeleteFragment|
+|                                                                    |  FirebaseFirestore|
+
+## AdminUserArrayAdapter
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Custom adapter for displaying a list of users in an admin interface. | User|
+| Loads and formats user profile data.                      |  Glide|
+|                                                                    |  Android UI|
+
+## CancelledEntrantsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of users who cancelled their participation in an event, fetched from Firestore. | User|
+| Loads and formats user profile data.                      |  FirebaseFirestore|
+|                                                                    |  CancelledEntrantAdapter|
+
+## EntrantActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Main screen for entrants, displaying a list of events,  | Event|
+| allowing navigation via bottom navigation, and supporting QR code scanning.     |  ZXing (QR Code Scanner)|
+|                                                                    |  EntrantEventAdapter|
+|                                                                    |  FirebaseFirestore|
+
+## FinalEntrantsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of users who are final participants in an event, fetched from Firestore.  | User|
+|                                                                               | FirebaseFirestore|
+|                                                                    |  FinalEntrantAdapter|
+
+## SelectedEntrantsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of users selected for participation in an event. | User|
+| Allows initiating a draw process.                                | SelectedEntrantAdapter|
+
+## AddEvent
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Handles event creation and updating, including field inputs and image uploads. | FirebaseFirestore|
+| Allows initiating a draw process.                                | FirebaseStorage|
+|                                                                 | Glide|
+
+## EventInfoActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays event details (name, time, location, etc.) and allows users to join a waiting list. | FirebaseFirestore|
+| Allows initiating a draw process.                                | EntrantActivity|
+
+## ManageEventsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Lists events where the user is waitlisted or canceled, and provides unjoin functionality with confirmation. | FirebaseFirestore|
+|                                                                   | EventListAdapter|
+
+## CreateFacilityActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Enables the creation of a new facility by collecting and validating user inputs, saving data in Firestore. | FirebaseFirestore|
+
+## EditFacilityActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Allows editing of existing facility details and updates Firestore with the changes. | FirebaseFirestore|
