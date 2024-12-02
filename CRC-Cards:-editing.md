@@ -269,3 +269,74 @@
 | Responsibilities                                                                  | Collaborators|
 |-----------------------------------------------------------------------------------|--------------|
 | Allows editing of existing facility details and updates Firestore with the changes. | FirebaseFirestore|
+
+## MyFacilityActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of facilities owned by the organizer and provides options to edit or create facilities. | FirebaseFirestore|
+|                                            | FacilityAdapter|
+
+## EntrantLocationDetailActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays detailed location data (name, address, timestamp) and shows the location on a Google Map. | GoogleMap|
+|                                            | LatLng|
+|                                            | MarkerOptions|
+|                                            | Intent|
+
+## LocationActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of users' locations participating in a specific event fetched from Firestore. | FirebaseFirestore|
+|                                            | RecyclerView|
+|                                            | LocationAdapter|
+
+## NotificationDetailActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays detailed information about a specific notification, including title, message, and timestamp. | TextView|
+|                                            | Intent|
+
+## NotificationsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Fetches and displays a list of notifications in a RecyclerView and allows interaction with individual notifications.|FirebaseFirestore|
+|                                            | NotificationAdapter|
+|                                            | Intent|
+
+## OrganizerActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of events organized by the user, |FirebaseFirestore|
+| provides options to add events or manage facilities,         | OrgEventAdapter|
+|  and ensures a default facility exists.      | Intent|
+
+## OrganizerInfo
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays detailed information about a specific event  |FirebaseFirestore|
+| and allows editing the event details or navigating back to the organizer menu.         | Glide|
+|  and ensures a default facility exists.      | Intent|
+
+## OrganizerMenu
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Central hub for managing an event, providing navigation to features like waiting lists,  |FirebaseFirestore|
+| QR codes, entrants, notifications, and location management.         | FloatingActionButton|
+|                                                        | Intent|
+
+## OrgCreateNotificationActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Allows the user to create and send notifications for an event. |FirebaseFirestore|
+| Notifications include title, content, type, and timestamp.         | UUID|
+|                                                        | Spinner|
