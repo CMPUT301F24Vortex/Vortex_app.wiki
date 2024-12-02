@@ -36,3 +36,12 @@ Through: in-person
 2. Helena completed myEvents Screen, EntrantActivity Screen, unjoining waiting list, confirmed selected events and waitinglist page for organizer. 
 3. Gyuirm and Helena found some bugs and fixed it.
 4. We also updated the git backlog.
+
+
+* 2024-12-01 Sun:
+Attendee: Alex, Helena, Gyurim, Sagar, Jay, Kris
+1. Alex integrated his work partly into the main.
+2. Gyurim fixed some bugs in code, unit test cases, Storyboard, Mockups, Admin UserDetails, profile, Facilities, Events, remove events etc.. Javadoc commenting
+3. Helena did UML, UI test case, generated javadoc into folder.
+4. Jay finished CRC Card
+5. Sagar tried to merge his work into main but couldn't...
