@@ -340,3 +340,79 @@
 | Allows the user to create and send notifications for an event. |FirebaseFirestore|
 | Notifications include title, content, type, and timestamp.         | UUID|
 |                                                        | Spinner|
+
+## OrgNotificationDetailsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays details of a selected notification and provides an option to delete it. |FirebaseFirestore|
+|                                                              | Button|
+|                                                        | Intent|
+
+## OrgNotificationsActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of notifications for a specific event, fetched from Firestore, |FirebaseFirestore|
+| and provides an option to create new notifications or view details of existing ones.  | OrgNotificationAdapter|
+|                                                        | Intent|
+
+## EditProfileActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Allows users to edit their profile details,  |FirebaseFirestore|
+| upload/change their avatar, and save updates to Firestore  | FirebaseStorage|
+|                                                        | Glide|
+|                                                | PopupMenu|
+|                                                        | Intent|
+
+## ProfileActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays user profile details,  |FirebaseFirestore|
+| loads data from Firestore, and initializes default profile data if not available.  | FirebaseStorage|
+|                                                        | Glide|
+|                                                | BottomNavigationView|
+|                                                        | Intent|
+
+## CustomScannerActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Customizes the QR code scanner view and handles the scanning process using CaptureManager.  |CaptureManager|
+| loads data from Firestore, and initializes default profile data if not available.  | DecoratedBarcodeView|
+
+## OrgQRCodeActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| QR code for a given event ID, using ZXing's BitMatrix for QR code creation. |BitMatrix|
+| loads data from Firestore, and initializes default profile data if not available.  | MultiFormatWriter|
+|                                                        | Intent|
+
+## QrScannerActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Handles scanning QR codes and redirects to the relevant activity with scanned content. |IntentIntegrator|
+| loads data from Firestore, and initializes default profile data if not available.  | Intent|
+|                                                        | EventInfoActivity|
+
+## OrgWaitingListActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Displays a list of users in the waiting list for a specific event,  |FirebaseFirestore|
+| allows for random selection of users, and stores selected users.  | RecyclerView|
+|                                                        | OrgWaitingListAdapter|
+|                                                | Intent|
+
+## MainActivity
+
+| Responsibilities                                                                  | Collaborators|
+|-----------------------------------------------------------------------------------|--------------|
+| Serves as the main entry point to the app,  |FirebaseFirestore|
+| provides role selection (Entrant, Organizer, Admin), and initializes default user profiles in Firestore.  | Toast|
+|                                                        | Intent|
